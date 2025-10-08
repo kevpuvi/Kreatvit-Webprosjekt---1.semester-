@@ -1,0 +1,207 @@
+/* side nr.2  */
+/*bakgrunn*/
+body {
+    background: url(resources/fifa3.jpeg) no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+/*bakgrunn*/
+
+/*navbar*/
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+
+
+}
+
+
+li {
+    float: left;
+}
+
+li a, .credit {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 5px 30px;
+    text-decoration: none;
+
+}
+
+li a:hover, .credits:hover .credit {
+    background-color:blue;
+
+}
+
+li.credits {
+    display: inline-block;
+}
+
+.credit-content {
+    display: none;
+    position: absolute;
+    background-color:darkcyan;
+    min-width: 107px;
+    box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.2);
+    z-index: 1;
+
+}
+
+.credit-content a {
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: flex;
+    text-align: left;
+}
+  
+.credit-content a:hover {
+    background-color: aqua;
+}
+
+.credits:hover .credit-content {
+    display: block;
+}
+/*navbar(slutt)*/
+
+/*animasjon for fifakortene i pakken*/
+
+/*hover effekt på fifakortene i pakken*/
+#fcard1, #fcard2, #fcard3 {
+    transition-property: all;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-out;
+    display: block;  
+    margin-left: auto;  
+    margin-right: auto;    
+}
+
+#fcard1:hover, #fcard2:hover, #fcard3:hover {
+    height: 500px;
+    width: 400px;
+}
+/*hover effekt på fifakortene i pakken(slutt)*/
+
+#fcard1 {
+    height: 400px;
+    width: 300px;
+
+}
+
+#fcard2 {
+    height: 400px;
+    width: 300px;
+    animation: myPack2;
+    animation-duration: 3s;
+    animation-play-state: inherit;
+    animation-fill-mode: forwards;
+    position: absolute;
+}
+
+@keyframes myPack2 {
+    from {transform: translateX(0);}
+    to {transform: translateX(-300px);}
+}
+
+#fcard3 {
+    height: 400px;
+    width: 300px;
+    animation: myPack3;
+    animation-duration: 3s;
+    animation-play-state: inherit;
+    animation-fill-mode: forwards;
+    position: absolute;
+    
+}
+
+@keyframes myPack3 {
+    from {transform: translateX(0);}
+    to {transform: translateX(300px);}
+}
+/*animasjon for fifakortene i pakken(slutt)*/
+
+/*fifakort som er plasse rt til venstre på siden, med en animsjon som gjør de større med hover*/
+#cards {
+    height: 100vh; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(30px 30px 30px  #222);
+}
+
+#navcard1:hover, #navcard2:hover, #navcard3:hover {
+    height: 350px;
+    width: 250px;
+}
+
+#navcard1, #navcard2, #navcard3 {
+    filter: drop-shadow(20px 20px 20px  #222);
+    margin-bottom: 150px;
+    transition-property: all;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-out;
+    display: block;  
+} 
+/*fifakort som er plassert til venstre på siden, med en animsjon som gjør de større med hover (slutt)*/
+
+/*plassering av fifakortene til venstre*/
+#navcard2 {
+    height: 300px;
+    width: 200px;
+    display: block;  
+    margin-left: 100px ;  
+    margin-right: auto;
+}
+
+#navcard1 {
+    height: 300px;
+    width: 200px;
+    display: block;  
+    margin-left: 100px ;  
+    margin-right: auto;
+}
+
+#navcard3 {
+    height: 300px;
+    width: 200px;
+    display: block;  
+    margin-left: 100px ;  
+    margin-right: auto;
+    margin-bottom: 500px;
+}
+/*plassering av fifakortene til venstre(slutt)*/
+
+/* rosa ramme rundt fifakortene*/
+.navcards {
+    border-width:2px;
+    border-style:solid;
+    border-color:magenta;
+} 
+/* rosa ramme rundt fifakortene(slutt)*/
+
+/*stats for fifakortene*/
+#stats2 {
+    position: absolute;
+    height: 268px;
+    top: 108%;
+    right: 10%;
+   
+}
+#stats1 {
+    position: absolute;
+    height: 268px;
+    top: 165%;
+    right: 5%;
+}
+#stats3 {
+    position: absolute;
+    height: 268px;
+    top: 219%;
+    right: 10%;
+}
